@@ -1,0 +1,6 @@
+import localFont from 'next/font/local';
+import type {Metadata} from 'next';import Header from '@/components/Header';import Footer from '@/components/Footer';import Motion from '@/components/Motion';import './globals.css';
+const manrope=localFont({src:'../public/fonts/manrope.ttf',variable:'--font-manrope',display:'swap',weight:'200 800'});
+const serif=localFont({src:'../public/fonts/dm-serif-italic.ttf',variable:'--font-serif',display:'swap',weight:'400',style:'italic'});
+export const metadata:Metadata={metadataBase:new URL(process.env.NEXT_PUBLIC_SITE_URL||'https://mehul-travels.yellowharp14.chatgpt.site'),title:{default:'Mehul Travels | Find your somewhere',template:'%s | Mehul Travels'},description:'Discover India and beyond with Mehul Travels. Explore inspiring destinations, flexible itineraries and holidays designed around you.',openGraph:{title:'Mehul Travels | Find your somewhere',description:'Less ordinary. More you. Discover your next journey with Mehul Travels.',type:'website',images:[{url:'/images/hero.jpg',width:2200,height:1467}]},robots:{index:true,follow:true}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body className={manrope.variable+' '+serif.variable}><a className="skip-link" href="#main">Skip to content</a><Header/>{children}<Footer/><Motion/></body></html>}

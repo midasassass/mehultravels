@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export default function Brand(){return <Link href="/" className="brand" aria-label="Mehul Travels home"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M3 30 14 9l7 13 5-8 11 16" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round"/><path d="m9 20 5 3 5-3M24 30h13" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round"/><circle cx="29" cy="7" r="3" fill="currentColor"/></svg><span>mehul<span className="brand-small">TRAVELS</span></span></Link>}
